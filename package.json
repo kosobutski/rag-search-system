@@ -16,8 +16,8 @@
     "ask": "tsx src/scripts/ask.ts",
     "prebuild": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
     "build": "tsc",
-    "db:up": "docker compose up -d",
-    "db:down": "docker compose down",
+    "db:up": "docker compose up -d qdrant",
+    "db:down": "docker compose stop qdrant",
     "db:logs": "docker compose logs -f qdrant"
   },
   "keywords": [],
