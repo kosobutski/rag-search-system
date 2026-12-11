@@ -4,7 +4,7 @@ import { searchChunks, type SearchResult } from "../vectorstore/index.ts";
 import { buildMessages, NO_ANSWER_PHRASE } from "./prompt.ts";
 
 // Сколько фрагментов ищем
-const TOP_K = 5;
+const TOP_K = 10;
 // Если лучший фрагмент похож слабее — ответа в базе нет, модель не вызываем.
 // Подобрано на тестах: вопросы не по теме дают до ~0.44, по теме — от ~0.52.
 const MIN_SCORE = 0.47;

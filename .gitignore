@@ -3,3 +3,5 @@ node_modules
 dist
 qdrant_storage
 data/chunks
+
+.tools
